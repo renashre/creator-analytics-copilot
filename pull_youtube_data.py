@@ -15,7 +15,9 @@ import re
 import csv
 
 # ============ CONFIG ============
-API_KEY = "AIzaSyBnNLVH_yfeVfZaEprOCDV8ri13mG26O9Q"  # <-- paste your key here
+import os
+API_KEY = os.environ.get("YOUTUBE_API_KEY", "YOUR_API_KEY")
+# <-- paste your key here
 
 CHANNELS = {
     "Kevin Stratvert": "UUfJT_eYDTmDE-ovKaxVE1ig",
